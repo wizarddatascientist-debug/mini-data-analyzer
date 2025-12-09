@@ -1,4 +1,4 @@
-# Mini Data Analyzer (Advanced Version)
+# Mini Data Analyzer 
 
 This project is a fully modular Python data analyzer designed for beginners and intermediate learners in Data Science and AI.
 
