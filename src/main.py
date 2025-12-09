@@ -1,8 +1,9 @@
-from analyzer.reader import read_csv
-from analyzer.stats import descriptive_stats
-from analyzer.filters import filter_by_condition
-from analyzer.charts import plot_column
-from analyzer.report import generate_report
+from reader import read_csv
+from stats import descriptive_stats
+from filters import filter_by_condition
+from  plotter import plot_column
+from pdf_report import generate_report
+
 
 def main():
     data = read_csv("data/students.csv")
@@ -12,7 +13,7 @@ def main():
 
     while True:
         print("\n--- Mini Data Analyzer ---")
-        print("1) نمایش تحلیل آماری")
+        print("1) نمایش تحلیل آماری") 
         print("2) فیلتر بر اساس شرط")
         print("3) رسم نمودار یک ستون")
         print("4) تولید گزارش PDF")

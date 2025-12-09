@@ -1,4 +1,4 @@
-from .utils import to_float
+from utils import to_float
 import statistics
 
 def numeric_columns(data):

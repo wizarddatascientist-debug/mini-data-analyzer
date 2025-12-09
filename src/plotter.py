@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-from .stats import get_column_values
+from stats import get_column_values
 
 def plot_column(data, column):
     values = get_column_values(data, column)
